@@ -8,6 +8,8 @@ An interactive Computer Graphics project developed using **C++**, **OpenGL**, an
 ## 📸 Preview
 
 > Add screenshots or GIFs here.
+> <img width="876" height="496" alt="Screenshot 2026-04-28 200107" src="https://github.com/user-attachments/assets/fe35f1ff-f19a-47b7-bef8-723b84889c63" />
+
 
 ## ✨ Features
 
